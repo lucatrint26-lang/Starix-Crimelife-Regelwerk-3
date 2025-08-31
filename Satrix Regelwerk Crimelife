@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Regelwerk</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --fg: #ffd400; /* kräftiges Gelb */
+      --fg-dim: #e5c600;
+      --accent: #ffea80;
+      --card: #0b0b0b;
+      --border: #222;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 16px/1.65 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Noto Sans", "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      letter-spacing: 0.2px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: linear-gradient(180deg, rgba(0,0,0,0.85), rgba(0,0,0,0.6));
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--border);
+    }
+    .wrap { max-width: 1000px; margin: 0 auto; padding: 20px 24px; }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(28px, 4vw, 44px);
+      line-height: 1.15;
+      letter-spacing: 0.5px;
+      text-shadow: 0 0 12px rgba(255, 212, 0, 0.25);
+    }
+    .subtitle{
+      margin-top: 6px;
+      color: var(--fg-dim);
+      font-size: 14px;
+    }
+
+    main { padding: 24px; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+    }
+
+    .rule { padding: 16px 14px; border-left: 3px solid var(--fg-dim); background: rgba(255, 212, 0, 0.02); }
+    .rule + .rule { margin-top: 14px; }
+
+    .rule h2 {
+      margin: 0 0 8px 0;
+      font-size: 18px;
+      line-height: 1.25;
+      letter-spacing: 0.3px;
+    }
+
+    .rule p { margin: 0.2em 0; }
+
+    .muted { color: var(--fg-dim); font-size: 14px; }
+
+    a { color: var(--accent); }
+
+    footer { color: var(--fg-dim); font-size: 13px; text-align:center; padding: 32px 16px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Regelwerk</h1>
+      <div class="subtitle">Hintergrund: Schwarz · Schrift: Gelb</div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="card" role="region" aria-label="Regelwerk Liste">
+        <div class="rule" id="r-3-1">
+          <h2>§ 3.1</h2>
+          <p>RDM und VDM ist verboten.</p>
+        </div>
+
+        <div class="rule" id="r-3-2">
+          <h2>§ 3.2</h2>
+          <p>Es ist strengstens verboten, jede Art von Autos sowie Heli's auf „Army-Base, Observatorium und Sandy Shores“ zu benutzen und wird mit einem Trolling-Bann bestraft. Ebenso ist es nicht gestattet, auf Events damit aufzutauchen. Es ist lediglich gestattet, Autos/Heli's außerhalb der oben genannten Zonen zu benutzen.</p>
+        </div>
+
+        <div class="rule" id="r-3-3">
+          <h2>§ 3.3</h2>
+          <p>Das dauerhafte Beleidigen ist verboten.</p>
+        </div>
+
+        <div class="rule" id="r-3-4">
+          <h2>§ 3.4</h2>
+          <p>Das Tragen von Helmen, die einen oder mehrere Kopfschüsse aushalten, ist verboten.</p>
+        </div>
+
+        <div class="rule" id="r-3-5">
+          <h2>§ 3.5</h2>
+          <p>Es muss ein deutlicher Schusscall gegeben werden. Die gegnerische Partei muss diesen hören und reagieren. Somit ist auch das Schießen ohne einen Schusscall untersagt.</p>
+          <p>Ein Beispiel für einen Schusscall lautet: „Gelbe Jacke, Hände hoch oder es knallt!“. Bei dem Schusscall muss durch das Nennen eines Erkennungsmerkmals (z.&nbsp;B. Kleidung) deutlich gemacht werden, wer gecallt wird. Ein Schusscall gilt für 1 Minute und eine Reaktionszeit von mindestens 2 Sekunden.</p>
+        </div>
+
+        <div class="rule" id="r-3-5-1">
+          <h2>§ 3.5.1</h2>
+          <p>Das Flüchten in die Safezone während eines aktiven Schussgefechts ist strengstens untersagt. Spieler, die sich in einem aktiven Schussgefecht befinden, müssen dieses außerhalb der Safezone beenden, bevor sie die Safezone betreten. (Bearbeitet)</p>
+        </div>
+
+        <div class="rule" id="r-3-5-2">
+          <h2>§ 3.5.2</h2>
+          <p><strong>New-Life-Regel:</strong> Sobald man nach einem Schussgefecht gestorben ist, ist es verboten, erneut an der Situation teilzunehmen. Der Schusscall ist auch mit dem Sterben erloschen.</p>
+        </div>
+
+        <div class="rule" id="r-3-5-3">
+          <h2>§ 3.5.3</h2>
+          <p>Das sogenannte „Grounding“ ist verboten. Personen, die an einem aktiven Schusscall beteiligt sind, müssen sich in unmittelbarer Nähe ihrer Team-Mates befinden. Diese müssen sich ebenfalls auf dem Boden befinden und darauffolgend nicht auf Dächern.</p>
+        </div>
+
+        <div class="rule" id="r-3-5-4">
+          <h2>§ 3.5.4</h2>
+          <p>Mehreren, unabhängigen Spielern zeitgleich einen Schusscall zu geben, ist nicht gestattet. (Multicalling)</p>
+        </div>
+
+        <div class="rule" id="r-3-6">
+          <h2>§ 3.6</h2>
+          <p>Eine Zivilistengruppe aus maximal 4 Personen darf miteinander agieren (Army). Hierbei wird verlangt, das gleiche Outfit zu tragen.</p>
+        </div>
+
+        <div class="rule" id="r-3-6-1">
+          <h2>§ 3.6.1</h2>
+          <p>In der Zone „Observatorium, Sandy Shores“ ist das Miteinanderagieren mit nur maximal 2 Personen erlaubt. Hierbei gelten die gleichen Regelungen bezüglich Merkmale wie bei den anderen Zonen.</p>
+        </div>
+
+        <div class="rule" id="r-3-7">
+          <h2>§ 3.7</h2>
+          <p>Das Ausgeben als Fraktionsmitglied und das Tragen von Fraktionsoutfits/Westen ist nicht gestattet.</p>
+        </div>
+
+        <div class="rule" id="r-3-8">
+          <h2>§ 3.8</h2>
+          <p>Das Benutzen von einem Soundboard ist strengstens verboten und zählt unter Trolling.</p>
+        </div>
+
+        <div class="rule" id="r-3-9">
+          <h2>§ 3.9</h2>
+          <p>Das Abziehen/Scammen von INGAME-Gütern innerhalb eines Handels ist nicht gestattet. Sollte ein solcher Handel stattfinden und eine der beiden Parteien abgezogen werden, kann dies zu einem temporären oder permanenten Ausschluss aus der Community führen.</p>
+        </div>
+
+        <div class="rule" id="r-4-0">
+          <h2>§ 4.0</h2>
+          <p>Bei der Zone „Observatorium“ ist lediglich das Nutzen der Waffe „Pistol, Pistol Mk2, Pistol .50“ gestattet.</p>
+        </div>
+
+        <div class="rule" id="r-4-0-1">
+          <h2>§ 4.0.1</h2>
+          <p>Der Berg sowie sonstige Erhöhungen sind verboten.</p>
+        </div>
+
+        <div class="rule" id="r-4-1">
+          <h2>§ 4.1</h2>
+          <p>Bei der Zone „Sandy Shores“ ist lediglich das Nutzen der Pistolen (außer „AP Pistole“) gestattet.</p>
+        </div>
+
+        <p class="muted">Letzte Aktualisierung: <time id="updated"></time></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    © <span id="year"></span> | Regelwerk
+  </footer>
+
+  <script>
+    // Kleines Komfort-Skript für Datum
+    const t = new Date();
+    document.getElementById('year').textContent = t.getFullYear();
+    document.getElementById('updated').textContent = t.toLocaleDateString('de-DE', { year: 'numeric', month: '2-digit', day: '2-digit' });
+  </script>
+</body>
+</html>
